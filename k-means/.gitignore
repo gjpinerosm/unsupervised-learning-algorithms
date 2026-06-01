@@ -10,6 +10,9 @@ __pycache__/
 # MACOS
 .DS_Store
 
+# Excel CSV Files
+*.csv
+
 # C extensions
 *.so
 
